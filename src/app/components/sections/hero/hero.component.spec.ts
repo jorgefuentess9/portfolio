@@ -51,7 +51,7 @@ describe('HeroComponent', () => {
     const hrefs = anchors.map(a => a.getAttribute('href'));
 
     expect(hrefs).toContain('https://github.com/jorgefuentess9');
-    expect(hrefs).toContain('https://www.linkedin.com/in/jorge-fuentes-aguilar-700838443/');
+    expect(hrefs).toContain('https://www.linkedin.com/in/jorge-fuentes-aguilar/');
     expect(hrefs).toContain('#contacto');
   });
 });

@@ -117,4 +117,4 @@ Para clonar y ejecutar este proyecto en tu entorno local:
 
 - **Web:** [jorgefuentes.dev](https://jorgefuentes.dev)
 - **GitHub:** [@jorgefuentess9](https://github.com/jorgefuentess9)
-- **LinkedIn:** [Jorge Fuentes Aguilar](https://www.linkedin.com/in/jorge-fuentes-aguilar-700838443/)
+- **LinkedIn:** [Jorge Fuentes Aguilar](https://www.linkedin.com/in/jorge-fuentes-aguilar/)
