@@ -16,8 +16,7 @@ describe('HeroComponent', () => {
     translate.setTranslation('es', {
       hero: {
         name: 'Jorge Fuentes Aguilar',
-        badge: 'DAM Developer',
-        subtitle: 'Estudiante de Desarrollo de Aplicaciones Multiplataforma - DAM',
+        subtitle: 'Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)',
         intro: 'Desarrollo aplicaciones de escritorio y web.',
         githubBtn: 'GitHub',
         contactBtn: 'Contacto'
@@ -33,12 +32,11 @@ describe('HeroComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render translated name, badge, subtitle and intro', () => {
+  it('should render translated name, subtitle and intro', () => {
     const el = fixture.nativeElement as HTMLElement;
-    expect(el.querySelector('.badge')?.textContent).toContain('DAM Developer');
     expect(el.querySelector('.hero__name')?.textContent?.trim()).toBe('Jorge Fuentes Aguilar');
     expect(el.querySelector('.hero__subtitle')?.textContent?.trim()).toBe(
-      'Estudiante de Desarrollo de Aplicaciones Multiplataforma - DAM'
+      'Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)'
     );
     expect(el.querySelector('.hero__intro')?.textContent?.trim()).toBe(
       'Desarrollo aplicaciones de escritorio y web.'

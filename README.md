@@ -54,7 +54,7 @@ portfolio/
 │   │   │   │   ├── header/                  # Cabecera, navegación, toggles (ES/EN y Dark/Light SVG)
 │   │   │   │   └── footer/                  # Pie de página y copyright dinámico
 │   │   │   └── sections/
-│   │   │       ├── hero/                    # Presentación DAM, status badge y enlaces
+│   │   │       ├── hero/                    # Presentación DAM y enlaces principales
 │   │   │       ├── projects/                # Grid 2x2 de proyectos con elevación y diálogo accesible de aviso
 │   │   │       ├── skills/                  # Grid 2x2 de habilidades con cajitas, logos SVG y color por tecnología
 │   │   │       ├── education/               # Timeline de formación DAM, ASTI Robotics Challenge y cursos Cisco

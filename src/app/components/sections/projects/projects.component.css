@@ -87,12 +87,6 @@
   transform: translateX(2px);
 }
 
-.dot-warning {
-  color: var(--warning);
-  font-size: 1.1rem;
-  line-height: 1;
-}
-
 /* Modal notice aviso */
 .notice-dialog-backdrop {
   position: fixed;
