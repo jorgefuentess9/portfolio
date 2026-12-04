@@ -272,12 +272,6 @@ a {
   color: var(--warning);
 }
 
-.badge--accent {
-  background: var(--accent-bg);
-  border: 1px solid var(--accent-border);
-  color: var(--accent);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

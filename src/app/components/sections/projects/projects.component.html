@@ -13,7 +13,6 @@
           <p class="project-kind">{{ project.kind }}</p>
           @if (project.inProgress || project.notice) {
             <span class="badge badge--warning">
-              <span class="dot-warning" aria-hidden="true">•</span>
               {{ 'projects.inProgressBadge' | translate }}
             </span>
           }
@@ -34,7 +33,7 @@
               type="button" 
               class="project-link notice-trigger" 
               (click)="showNotice(project, $event)">
-              {{ 'projects.viewProject' | translate }} <span aria-hidden="true">↗</span>
+              {{ 'projects.viewProject' | translate }}
             </button>
           } @else {
             <a 

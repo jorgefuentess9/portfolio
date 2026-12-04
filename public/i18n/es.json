@@ -14,8 +14,7 @@
   },
   "hero": {
     "name": "Jorge Fuentes Aguilar",
-    "badge": "DAM Developer",
-    "subtitle": "Estudiante de Desarrollo de Aplicaciones Multiplataforma - DAM",
+    "subtitle": "Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)",
     "intro": "Desarrollo aplicaciones de escritorio y web con foco en el código limpio, arquitecturas escalables y bases de datos bien estructuradas. Me gusta que las soluciones sean simples, legibles y fáciles de mantener.",
     "githubBtn": "GitHub",
     "contactBtn": "Contacto"
@@ -63,7 +62,7 @@
         "tags": ["PostgreSQL", "Base de Datos", "Web"],
         "link": "#",
         "inProgress": true,
-        "notice": "Proyecto en desarrollo: Actualmente estoy diseñando la arquitectura de datos y la interfaz de DataGame. ¡Estará disponible pronto!",
+        "notice": "Actualmente estoy diseñando la arquitectura de datos y la interfaz de DataGame. Estará disponible pronto.",
         "noticeTitle": "~/datagame"
       }
     ]
@@ -161,7 +160,6 @@
     "sectionPrefix": "~/",
     "sectionTitle": "contacto",
     "sectionSubtitle": "¿Tienes una propuesta, una duda o quieres colaborar en un proyecto?",
-    "introText": "Escríbeme a través del siguiente formulario y te responderé con la mayor brevedad. También puedes encontrarme en mis perfiles oficiales.",
     "formName": "Nombre completo",
     "formNamePlaceholder": "Ej. Alex García",
     "formEmail": "Correo electrónico",
@@ -170,7 +168,7 @@
     "formMessagePlaceholder": "Cuéntame sobre tu propuesta, proyecto o consulta...",
     "submitBtn": "Enviar mensaje",
     "sendingBtn": "Enviando mensaje...",
-    "successMsg": "¡Mensaje enviado con éxito! Te responderé lo antes posible.",
+    "successMsg": "Mensaje enviado. Te responderé lo antes posible.",
     "errorMsg": "Ocurrió un error al enviar el mensaje. Por favor intenta de nuevo."
   },
   "footer": {
